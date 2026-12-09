@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `sortie` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # sortie
 
 **`ORDER BY` restricted to an allowlisted column — a blind-SQLi ordering oracle proven blocked both ways in CI.**
